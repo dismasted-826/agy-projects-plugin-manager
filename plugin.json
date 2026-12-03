@@ -1,0 +1,18 @@
+{
+  "name": "agy-projects-plugin-manager",
+  "displayName": "AGY Projects Plugin Manager",
+  "version": "0.1.0",
+  "description": "Manage Antigravity plugins globally or per project via a local pool (~/.gemini/plugin-pool). Before uninstalling, run Settings → Clean Uninstall to restore parked plugins.",
+  "author": {
+    "name": "dismasted-826",
+    "url": "https://github.com/dismasted-826"
+  },
+  "homepage": "https://github.com/dismasted-826/agy-projects-plugin-manager",
+  "repository": "https://github.com/dismasted-826/agy-projects-plugin-manager",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Open the Projects Plugin Manager in the side pane",
+    "Sync my installed plugins into the local plugin pool",
+    "Review which plugins are enabled globally vs per project"
+  ]
+}
