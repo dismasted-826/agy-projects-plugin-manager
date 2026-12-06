@@ -1,0 +1,30 @@
+{
+  "name": "agy-projects-plugin-manager",
+  "version": "0.1.0",
+  "description": "Visual side-pane and sidebar plugin manager for Google Antigravity with a shared plugin pool, global management, and per-project isolation.",
+  "type": "module",
+  "license": "MIT",
+  "author": "dismasted-826",
+  "homepage": "https://github.com/dismasted-826/agy-projects-plugin-manager#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dismasted-826/agy-projects-plugin-manager.git"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/*.test.mjs",
+    "install:local": "node scripts/install-local.mjs",
+    "uninstall:local": "node scripts/uninstall-local.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^1.0.0",
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^4.6.6"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
